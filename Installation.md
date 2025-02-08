@@ -4,3 +4,5 @@ git clone https://github.com/KnitnatsnoK/PyCra
 cd PyCra/PyCra
 python Setup/setup.py
 ```
+
+Or alternitavely just install PyCra in github with the .zip-extension and then unpack it. 
