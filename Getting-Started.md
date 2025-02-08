@@ -8,3 +8,4 @@ def tick():
 
 ```
 
+As said, you can modify this file as you want. Just make sure a function named ```tick()``` with no inputs exists.
