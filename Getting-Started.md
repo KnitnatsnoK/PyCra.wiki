@@ -21,8 +21,6 @@ Your project structure will look like this:
     └── 📁Scenes
         └── test_scene.pkl.gz
     └── 📁Scripts
-        └── 📁__pycache__
-            └── main.cpython-312.pyc
         └── assets.py
         └── caches.py
         └── CUUI.py
