@@ -13,7 +13,31 @@ In the terminal of your editor (or in the command prompt), you will get an input
 ![image](https://github.com/user-attachments/assets/ee0540f6-ed90-41fe-93ac-9ac4759d1c5c)  
 
 Your project structure will look like this:
-
+```
+└── 📁Example Project
+    └── 📁Assets
+        └── Placeholder.png
+        └── PyCra Icon.jpg
+    └── 📁Scenes
+        └── test_scene.pkl.gz
+    └── 📁Scripts
+        └── 📁__pycache__
+            └── main.cpython-312.pyc
+        └── assets.py
+        └── caches.py
+        └── CUUI.py
+        └── game_handler.py
+        └── global_settings.py
+        └── global_values.py
+        └── global_variables.py
+        └── imports.py
+        └── joystick_manager.py
+        └── main.py
+        └── objects.py
+        └── UI.py
+        └── value_assets.py
+        └── window_manager.py
+```
 
 ## Programming
 You can modify the main.py file inside your Project-folder located at: ```PyCra\Projects\{Project_Name}\Scripts\main.py```
