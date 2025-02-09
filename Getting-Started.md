@@ -43,7 +43,7 @@ You may notice, that the project structure is very similar to the PyCra structur
 ###### In PyCra, you can just press on the run-button to run the project. If you want to run the game without PyCra, you can run ```game_handler.py``` (inside your project!!) to run it.
 
 ## Programming
-You can modify the main.py file inside your Project-folder located at: ```PyCra\Projects\{Project_Name}\Scripts\main.py```
+You can modify the main.py file inside your Project-folder located at: ```PyCra\Projects\{Project_Name}\Scripts\main.py```  
 By default the main.py in your project will look like this:
 ```
 # You can import necessary modules or functions from .py files in the "Scripts" folder
