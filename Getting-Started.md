@@ -40,7 +40,7 @@ Your project structure will look like this:
 
 You may notice, that the project structure is very similar to the PyCra structure. That's because the files inside a project are identical to the game engine's files. The only difference is that instead of running PyCra with ```main.py```, you run your project with ```game_handler.py``` (inside your project!!).
 
-###### In PyCra, you can just press on the run-button to run the project or press ctrl+F5. If you want to run the game without PyCra, you can run ```game_handler.py``` (inside your project!!) to run it.
+###### In PyCra, you can just press on the run-button or press ctrl+F5 to run the project. If you want to run the game without PyCra, you can run ```game_handler.py``` (inside your project!!) to run it.
 
 ## Programming
 You can modify the main.py file inside your Project-folder located at: ```PyCra\Projects\{Project_Name}\Scripts\main.py```  
