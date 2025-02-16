@@ -43,3 +43,10 @@ while True:
 
     renderer.present() # pygame.display.update()
 ```
+
+Advantages of `Texture()` over `pygame.Surface()`:
+- Faster rendering  
+- Way faster and easier scaling of Textures (no slow `pygame.transform`)
+- Easy rotation  
+- Alpha blending  
+- (More manipulation using `Image()`)  
