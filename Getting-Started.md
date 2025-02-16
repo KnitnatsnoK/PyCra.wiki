@@ -57,5 +57,5 @@ def tick():
 You can modify this file as much as you want. Just make sure a function named ```tick()``` with no inputs exists.
   
   
-> **Do NOT, and I repeat do NOT change the `engine_generated` or `user_creation` boolean attributes of any function or class!!  
-> That would mess with the scene-saving-system and you may lose all progress!**
+**Do NOT, and I repeat do NOT change the `engine_generated` or `user_creation` boolean attributes of any function or class!!  
+That would mess with the scene-saving-system and you may lose all progress!**
