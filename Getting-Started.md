@@ -45,7 +45,7 @@ You may notice, that the project structure is very similar to the PyCra structur
 ## Programming
 You can modify the main.py file inside your Project-folder located at: ```PyCra\Projects\{Project_Name}\Scripts\main.py```  
 By default the main.py in your project will look like this:
-```
+``` python
 # You can import necessary modules or functions from .py files in the "Scripts" folder
 
 # This function runs every frame, so don't do any 'while True - loops' if possible
