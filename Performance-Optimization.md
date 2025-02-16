@@ -1,8 +1,7 @@
 ## Optimizations inside PyCra
+### Rendering:
+PyCra uses beta hardware-accelerated pygame(-ce) for rendering.  
 
-#### Rendering:
-PyCra uses beta hardware-accelerated pygame(-ce) for rendering.
-  
 It uses classes inside ```pygame._sdl2.video```:  
 ```pygame._sdl2.video.Window```  
 ```pygame._sdl2.video.Renderer```  
@@ -10,7 +9,7 @@ It uses classes inside ```pygame._sdl2.video```:
 (```pygame._sdl2.video.Image```)  
 
 There are only a few minor changes to transform regular pygame-rendering with surfaces to the beta-way of doing it:
-1. You use the `Window()` and `Renderer()` class instead of `pygame.display.set_mode()`
+1. You use the `Window()` and `Renderer()` instead of `pygame.display.set_mode()`
 2. You use `Renderer.clear()` and `Renderer.present()` instead of (some way of clearing the screen and) `pygame.display.update()`
 3. You use `Texture()` or `Image()` instead of `pygame.Surface()`
 4. To draw an image to the screen, you use `Texture.draw()` instead of `Surface.blit(screen)`
