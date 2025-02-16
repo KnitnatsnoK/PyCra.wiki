@@ -32,7 +32,7 @@ while True:
         if event.type == pygame.QUIT:
             pygame.quit()
 
-    renderer.clear() # draw background to clear old frame
+    renderer.clear() # pygame.draw.rect(screen, (0, 0, 0), (0, 0, 640, 480))
 
     bird_texture.draw(dstrect=(bird_position[0], bird_position[1], bird_size[0], bird_size[1])) # screen.blit(bird_surface, (bird_position[0], bird_position[1], bird_size[0], bird_size[1]))
 
