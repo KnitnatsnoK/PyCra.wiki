@@ -8,7 +8,7 @@ Welcome to the official documentation for Pycra! 🎮
 
 ## 🔍 Features
 - [Scenes & GameObjects](https://github.com/KnitnatsnoK/Pycra/wiki/Scenes-&-GameObjects) (empty)
-- [Rendering System](https://github.com/KnitnatsnoK/Pycra/wiki/Rendering) (empty)
+- [Windows](https://github.com/KnitnatsnoK/Pycra/wiki/Windows)
 - [Physics & Collisions](https://github.com/KnitnatsnoK/Pycra/wiki/Physics) (empty)
 
 ## ⚙️ Advanced Topics
