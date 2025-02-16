@@ -15,6 +15,7 @@ There are only a few minor changes to transform regular pygame-rendering with su
 3. You use `Texture()` or `Image()` instead of `pygame.Surface()`
 4. To draw an image to the screen, you use `Texture.draw()` instead of `Surface.blit(screen)`
 
+Example code:  
 ``` python
 import pygame
 from pygame._sdl2.video import Window, Renderer, Texture#, Image
