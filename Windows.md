@@ -1,4 +1,4 @@
-## PyCra's rendering-system
+## PyCra's window-management
 
 PyCra uses a custom-made `Window_Manager` class to handle window-related functionality efficiently. This class provides various attributes and methods to manage window-size, positioning, UI elements, etc.
 
