@@ -1,0 +1,2 @@
+**Do NOT, and I repeat do NOT change the `engine_generated` or `user_creation` boolean attributes of any function or class!!  
+That would mess with the scene-saving-system and you may lose all progress!**
