@@ -6,21 +6,21 @@ PyCra uses a custom-made `Window_Manager` class to handle window-related functio
 
 #### Attributes:
 
-- window: Stores the `Window` object associated with the manager.
+- `window`: Stores the `Window` object associated with the manager.
 
-- window_size: A `vec2` object representing the window's current size.
+- `window_size`: A `vec2` object representing the window's current size.
 
-- renderer: An instance of `Renderer` for rendering UI elements.
+- `renderer`: An instance of `Renderer` for rendering UI elements.
 
-- UI_elements: A list containing primary UI elements.
+- `UI_elements`: A list containing primary UI elements.
 
-- second_UI_elements: A list for secondary UI elements, typically used for overlays.
+- `second_UI_elements`: A list for secondary UI elements, typically used for overlays.
 
-- manual_render: A boolean indicating whether rendering should be handled manually.
+- `manual_render`: A boolean indicating whether rendering should be handled manually.
 
-- last_action_element: Keeps track of the last interacted UI element.
+- `last_action_element`: Keeps track of the last interacted UI element.
 
-- fullscreen: Boolean flag for fullscreen mode.
+- `fullscreen`: Boolean flag for fullscreen mode.
 
 #### Methods:
 
