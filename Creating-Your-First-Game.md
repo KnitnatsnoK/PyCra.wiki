@@ -28,3 +28,5 @@ def tick():
 	player.vel.x = 5 * (KEYS.check_pressed(pg.K_RIGHT) - KEYS.check_pressed(pg.K_LEFT))
 	player.vel.y = 5 * (KEYS.check_pressed(pg.K_DOWN) - KEYS.check_pressed(pg.K_UP))
 ```
+This script will create a controllable `GameObject` with a Texture, that can be moved using the arrow keys.  
+The line `G.value = 0` removes gravity for all `GameObjects`.  
