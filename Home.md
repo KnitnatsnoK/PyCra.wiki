@@ -4,7 +4,8 @@ Welcome to the official documentation for Pycra! 🎮
 
 ## 📖 Getting Started
 - [Installation](https://github.com/KnitnatsnoK/Pycra/wiki/Installation)
-- [Creating Your First Game](https://github.com/KnitnatsnoK/Pycra/wiki/Getting-Started)
+- [Basic Informations](https://github.com/KnitnatsnoK/Pycra/wiki/Getting-Started)
+- [Creating your first game](https://github.com/KnitnatsnoK/Pycra/wiki/Creating-Your-First-Game)
 
 ## 🔍 Features
 - [Scenes & GameObjects](https://github.com/KnitnatsnoK/Pycra/wiki/Scenes-&-GameObjects) (empty)
