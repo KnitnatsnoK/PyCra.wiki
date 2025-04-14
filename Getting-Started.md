@@ -33,6 +33,7 @@ Your project structure will look like this:
         └── joystick_manager.py
         └── main.py
         └── objects.py
+        └── sound.py
         └── UI.py
         └── value_assets.py
         └── window_manager.py
